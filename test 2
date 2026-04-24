@@ -1,0 +1,113 @@
+.dcb-course-session-add-to-calendar {
+ display: none !important;
+}
+/* Hide "Add to calendar" button after ILT enrollment */
+.dcb-course-session-player-choose-session-enrollment-successful-dialog-actions 
+button[iconsvgname="open_in_new"] {
+    display: none !important;
+}
+
+/* Hide Page Title and Description*/
+#doc-layout-title-bar {
+  display: none !important;
+}
+
+/* Sign-in pop-up window block */
+.external-simple-content {
+  border-radius: 20px;
+  overflow: hidden;
+  z-index: 1; /* To ensure it stacks above the background */
+}
+/* Sign-in pop-up window */
+.external-simple-signin.ng-star-inserted,
+/* Cards in Built-in pages (e.g. My catalogs, My Courses and Learning Plans, etc) */
+.ui-card-wrapper,
+/* Course Panel Thumbnails within Learning Plans */
+.ui-card-header,
+/* Enrollment Types badges (e.g. Mandatory, optional, etc) */
+.lmn-badge-status-theme-info,
+/* Locked courses */
+dcb-sh-content-thumbnail {
+  border-radius: 10px !important;
+  overflow: hidden; /* ensures content respects the rounded corners */
+}
+/* Badges status (Not Started, In Progress, Completed) */
+.ui-badge-status,
+/* Buttons */
+button {
+  border-radius: 100px !important;
+  overflow: hidden; /* ensures child elements also follow the rounded shape */
+}
+/* Widgets in widgets pages */
+.pages-widget-page .single-widget *:not(.title):not(.ui-carousel-title):not(.ui-text-link):not(.ui-card-title):not(.ui-typography-heading-5):not(.subtitle) {
+  border-radius: 10px;
+}
+
+
+/* Hide Calendar Search Bar */ 
+docebo-accessible-calendar-search-bar > .data-browser { 
+  display: none !important; 
+}
+/* Monthly Calendar Search Bar */
+docebo-accessible-calendar-search-bar > .data-browser {
+  background-color: rgb(14, 72, 139);
+  border: transparent ;
+  color: white ;
+}
+/* Monthly Calendar Top Banner */
+docebo-accessible-calendar-navbar > .navContainer {
+  background-color: rgb(14, 72, 139) !important;
+  color: white;
+}
+/* Monthly Calendar Weekly Dates header - Boxes (M, T, W, etc) */
+thead > .lmn-typography-label-3 {
+  background-color: white !important;
+}
+/* Monthly Calendar Weekly Dates header - Value (M, T, W, etc) */
+thead > .lmn-typography-label-3 span[aria-hidden="true"] {
+    font-weight: 900 !important;
+    color: #565656 !important;
+}
+/* Monthly Calendar Dates boxes (1, 2, 3, etc) */
+.focus-ring {
+  background-color: white !important;
+  color: #9b9b9b;
+  width: 1.5rem !important; /* you can reduce the size by changing 1.5rem by 1.2 or lower  */
+  height: 1.5rem !important; /* you can reduce the size by changing 1.5rem by 1.2 or lower  */
+}
+/* Weekly Calendar Weekly Dates Header (that includes all the weekly dates) */
+.docebo-accessible-calendar-navbar-custom-content {
+  background-color: white !important;
+}
+/* Weekly Calendar Weekly Dates boxes (Mon X, Tue Y, Wed Z, etc) */
+.week-button-xs {
+  color: rgb(14, 72, 139) !important;
+}
+/* Monthly Calendar Dates boxes (1, 2, 3, etc) */
+.focus-ring {
+  width: 1.5rem !important; /* you can reduce the size by changing 1.5rem by 1.2 or lower  */
+  height: 1.5rem !important; /* you can reduce the size by changing 1.5rem by 1.2 or lower  */
+}
+/* Not Started */
+.ui-badge-status-success,
+.ui-list-item-status-not_started .ui-badge-status-success {
+  background-color: #020050 !important;
+  color: #ffffff !important;
+}
+/* In Progress */
+.ui-badge-status-neutral,
+.ui-list-item-status-in_progress .ui-badge-status-neutral,
+.ui-card-status-in_progress .ui-badge-status-neutral {
+  background-color: #F7681E !important;
+  color: #ffffff !important;
+}
+/* Completed */
+.ui-card-header:has(+ ui-card-content span.color-accent-tertiary) .ui-badge-status-neutral,
+.ui-list-item-status-completed .ui-badge-status-neutral,
+.ui-card-status-completed .ui-badge-status-neutral {
+  background-color: #008767 !important;
+  color: #ffffff !important;
+}
+.pages-widget-page .single-widget *:not(.title):not(span):not(p):not(.ui-text-link):not(.ui-card-title):not(.ui-typography-heading-5):not(.subtitle):not(.dropdown-head) {
+    border-radius: 10px;
+}
